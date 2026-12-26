@@ -1,10 +1,12 @@
 import { comarkContent } from "comark-content";
+import { defineCachedHandler } from "nitro/cache";
+import { useKV } from "nitro/kv";
 import { variantContent, variantField } from "../../../src/portable/content";
 import { variantGroups, variantResolver } from "../../variant-groups";
 
-export default defineCachedEventHandler(
+export default defineCachedHandler(
   async () => {
-    const assets = useStorage("assets:editorial");
+    const assets = useKV("assets:editorial");
     const readFile = async (key: string) => {
       const body = await assets.getItem(key);
       if (typeof body !== "string") throw new Error(`Missing editorial asset "${key}".`);
