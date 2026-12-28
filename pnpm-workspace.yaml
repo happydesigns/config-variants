@@ -10,6 +10,9 @@ catalog:
   nuxt: ^4.6.4
   tailwindcss: ^4.3.5
   zod: ^4.6.7
+catalogs:
+  runtime:
+    nuxt: ^4.7.1
 allowBuilds:
   "@parcel/watcher": true
   better-sqlite3: true

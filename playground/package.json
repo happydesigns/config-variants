@@ -12,7 +12,8 @@
     "@nuxt/ui": "catalog:",
     "better-sqlite3": "^13.2.0",
     "comark-content": "catalog:",
-    "nuxt": "catalog:",
+    "nitro": "3.0.26122300",
+    "nuxt": "catalog:runtime",
     "tailwindcss": "catalog:"
   },
   "devDependencies": {

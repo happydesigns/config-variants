@@ -5,6 +5,7 @@ export default defineNuxtConfig({
   modules: ["../src/module", "@nuxt/content", "@nuxt/ui"],
   devtools: { enabled: true },
   compatibilityDate: "2026-05-04",
+  nitroLegacy: false,
   css: ["~/assets/css/main.css"],
   nitro: {
     serverAssets: [
