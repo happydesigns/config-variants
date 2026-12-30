@@ -1,9 +1,7 @@
 # Config Variants
 
 <p>
-  <!-- Uncomment the npm badge after the first npm publication.
   <a href="https://npmx.dev/package/@happydesigns/config-variants"><img src="https://img.shields.io/npm/v/@happydesigns/config-variants.svg?style=flat&amp;colorA=18181B&amp;colorB=F28564" alt="npm version"></a>
-  -->
   <a href="LICENSE"><img src="https://img.shields.io/github/license/happydesigns/config-variants?style=flat&amp;colorA=18181B&amp;colorB=F28564" alt="MIT license"></a>
   <a href="docs/content/docs/10.platform-preview.md#portable-core"><img src="https://img.shields.io/badge/TypeScript-18181B?logo=typescript" alt="TypeScript guide"></a>
   <a href="docs/content/docs/1.getting-started.md"><img src="https://img.shields.io/badge/Nuxt-18181B?logo=nuxt" alt="Nuxt quickstart"></a>
@@ -47,7 +45,9 @@ Nuxt resolves the module entry automatically. Import [Nuxt-specific types](docs/
 
 ## Upgrading
 
-See the [migration guide](docs/content/docs/9.migration-0-3.md) when upgrading from `@happydesigns/nuxt-variants`.
+Moving from `@happydesigns/nuxt-variants` 0.2? A later parent can now supply a value it inherits from a shared base. [Check the upgrade example](https://github.com/happydesigns/config-variants/blob/main/docs/content/docs/9.migration-0-3.md#parent-precedence) before switching packages, especially if a resolved value determines a storage key.
+
+If a file only imports `defineVariantRegistry` from `@happydesigns/nuxt-variants/schemas`, switch that import to `@happydesigns/config-variants`. This keeps validator types out of registry-only files. For schema composition, [check the validator requirements](https://github.com/happydesigns/config-variants/blob/main/docs/content/docs/5.content-schemas.md) before adopting `@happydesigns/config-variants/schemas`.
 
 ## Development
 

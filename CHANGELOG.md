@@ -4,9 +4,9 @@
 
 Config Variants 0.3 is the first release under `@happydesigns/config-variants`. You can use the typed configuration resolver in plain TypeScript, select variants for Nuxt pages and Comark Content documents, and trace where settings come from in the inspector. The package also includes schema helpers for Nuxt Content v3.
 
-If you are upgrading from `@happydesigns/nuxt-variants`, update the package imports and check variants that inherit from multiple parents. A later parent’s resolved settings can take precedence even when it inherits them from a shared base. See the [migration guide](https://github.com/happydesigns/config-variants/blob/v0.3.0/docs/content/docs/9.migration-0-3.md).
+If you are upgrading from `@happydesigns/nuxt-variants`, update the package imports and check variants that inherit from multiple parents. A later parent’s resolved settings can take precedence even when it inherits them from a shared base. See the [migration guide](https://github.com/happydesigns/config-variants/blob/c6276f3459970ad7ac96efc2bdf37efa692820e3/docs/content/docs/9.migration-0-3.md).
 
-[compare changes](https://github.com/happydesigns/config-variants/compare/v0.2.0...v0.3.0)
+[compare changes](https://github.com/happydesigns/config-variants/compare/v0.2.0...c6276f3459970ad7ac96efc2bdf37efa692820e3)
 
 ### 🚀 Enhancements
 
